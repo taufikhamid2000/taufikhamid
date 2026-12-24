@@ -28,13 +28,13 @@ export default function HeroIntro() {
 
         <BioDisclosure>
           <p className="text-base md:text-lg text-foreground/75 text-balance mb-3">
-            A full-stack developer based in {SITE.location}. I build products end to end &mdash;
-            Next.js/TypeScript front-ends, ASP.NET Core and Supabase back-ends, and native Android
-            in Kotlin.
+            A full-stack developer based in {SITE.location}. I build products end to end:
+            web and mobile apps with Expo, React Native and Next.js, back ends with ASP.NET Core and
+            Supabase, and native Android in Kotlin.
           </p>
           <p className="text-sm md:text-base text-foreground/65 text-balance mb-3">
-            Most of my projects tackle specifically Malaysian problems: personal finance and LHDN
-            tax relief, government queueing, and student surveys.
+            Most of my work tackles everyday Malaysian problems. The Jom apps are ten of them,
+            covering money, commuting, studying, job hunting and more, with one login and one design.
           </p>
           <p className="text-sm md:text-base text-foreground/65 mb-5 md:mb-6">
             Currently: <span className="text-foreground">{SITE.availability.toLowerCase()}</span>.

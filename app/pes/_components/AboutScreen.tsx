@@ -5,7 +5,7 @@ import type { PesSite } from '../types';
 import { useLocale, useT } from './PesLocale';
 import ScreenShell from './ScreenShell';
 
-const STACK = ['Next.js', 'TypeScript', 'ASP.NET Core', 'Supabase', 'Kotlin', 'Tailwind CSS'];
+const STACK = ['Expo', 'React Native', 'Next.js', 'TypeScript', 'ASP.NET Core', 'Supabase', 'Kotlin'];
 
 export default function AboutScreen({
   site,
