@@ -50,7 +50,7 @@ const icons: Record<string, ReactNode> = {
     </svg>
   ),
   // House/door (room rental)
-  BilikSewa: (
+  JomBilik: (
     <svg {...props}>
       <path d="M3 11l9-7 9 7" />
       <path d="M5 10v10h14V10" />

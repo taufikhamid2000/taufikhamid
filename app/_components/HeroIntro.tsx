@@ -33,7 +33,7 @@ export default function HeroIntro() {
             Supabase, and native Android in Kotlin.
           </p>
           <p className="text-sm md:text-base text-foreground/65 text-balance mb-3">
-            Most of my work tackles everyday Malaysian problems. The Jom apps are ten of them,
+            Most of my work tackles everyday Malaysian problems. The Jom apps are eleven of them,
             covering money, commuting, studying, job hunting and more, with one login and one design.
           </p>
           <p className="text-sm md:text-base text-foreground/65 mb-5 md:mb-6">

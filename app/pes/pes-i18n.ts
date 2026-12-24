@@ -174,7 +174,7 @@ const en: PesDict = {
     availability: 'Open to full-stack / backend roles',
     p1: (loc) =>
       `A full-stack developer based in ${loc}. I build products end to end: web and mobile apps with Expo, React Native and Next.js, back ends with ASP.NET Core and Supabase, and native Android in Kotlin.`,
-    p2: 'Most of my work tackles everyday Malaysian problems. The Jom apps are ten of them, covering money, commuting, studying, job hunting and more, with one login and one design.',
+    p2: 'Most of my work tackles everyday Malaysian problems. The Jom apps are eleven of them, covering money, commuting, studying, job hunting and more, with one login and one design.',
     stats: { projects: 'PROJECTS', live: 'LIVE', building: 'BUILDING', featured: 'FEATURED' },
   },
   contact: {
@@ -281,7 +281,7 @@ const ms: PesDict = {
     availability: 'Terbuka untuk peranan full-stack / backend',
     p1: (loc) =>
       `Pembangun full-stack yang berpangkalan di ${loc}. Saya membina produk dari hujung ke hujung: aplikasi web dan mudah alih dengan Expo, React Native dan Next.js, bahagian belakang dengan ASP.NET Core dan Supabase, serta Android asli dalam Kotlin.`,
-    p2: 'Kebanyakan projek saya menangani masalah harian rakyat Malaysia. Sepuluh daripadanya ialah aplikasi Jom, untuk kewangan, perjalanan, pembelajaran, mencari kerja dan banyak lagi, dengan satu log masuk dan satu reka bentuk.',
+    p2: 'Kebanyakan projek saya menangani masalah harian rakyat Malaysia. Sebelas daripadanya ialah aplikasi Jom, untuk kewangan, perjalanan, pembelajaran, mencari kerja dan banyak lagi, dengan satu log masuk dan satu reka bentuk.',
     stats: { projects: 'PROJEK', live: 'LANGSUNG', building: 'DIBINA', featured: 'TERBAIK' },
   },
   contact: {
